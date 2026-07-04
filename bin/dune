@@ -1,0 +1,4 @@
+(executable
+ (public_name ass-compiler)
+ (name main)
+ (libraries ass_compiler))
